@@ -1,0 +1,69 @@
+# ===========================
+#  Python
+# ===========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+*.whl
+
+# ===========================
+#  Virtual environments
+# ===========================
+.venv/
+venv/
+ENV/
+
+# ===========================
+#  uv
+# ===========================
+# keep uv.lock in repo for reproducibility
+
+# ===========================
+#  Jupyter Notebook
+# ===========================
+.ipynb_checkpoints/
+*.ipynb_output/
+
+# ===========================
+#  IDE / Editors
+# ===========================
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.project
+.settings/
+
+# ===========================
+#  OS files
+# ===========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===========================
+#  CUDA / PyTorch build
+# ===========================
+*.o
+*.ptx
+*.cubin
+
+# ===========================
+#  Prebuilt wheels (large binaries)
+# ===========================
+.wheels/
+
+# ===========================
+#  Misc / junk
+# ===========================
+=1.1.0
+*.log
+*.bak
+*.tmp
